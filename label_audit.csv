@@ -1,0 +1,104 @@
+image_id,labels_given,house_rule_label,model_suggestion,model_confidence,final_label,action,reason
+patch_0016,A=ok;B=ok;C=,ok,N/A,0.0,,removed,"blank dark frame (mean=4.0, std=2.6)"
+patch_0049,A=ok;B=ok;C=,ok,N/A,0.0,,removed,exact pixel duplicate of gold image gold_018
+patch_0102,A=ok;B=ok;C=,ok,N/A,0.0,,removed,"blank dark frame (mean=4.0, std=2.6)"
+patch_0145,A=ok;B=hole;C=,ok,N/A,0.0,,removed,exact pixel duplicate of gold image gold_019
+patch_0146,A=ok;B=ok;C=,ok,N/A,0.0,,removed,exact pixel duplicate of gold image gold_052
+patch_0158,A=ok;B=ok;C=ok,ok,N/A,0.0,,removed,"blank dark frame (mean=4.0, std=2.6)"
+patch_0261,A=hole;B=hole;C=hole,hole,N/A,0.0,,removed,exact pixel duplicate of gold image gold_053
+patch_0285,A=ok;B=ok;C=ok,ok,N/A,0.0,,removed,exact pixel duplicate of gold image gold_077
+patch_0446,A=stain;B=;C=stain,stain,N/A,0.0,,removed,exact pixel duplicate of gold image gold_096
+patch_0003,A=stain;B=stain;C=,stain,broken_end,0.553,stain,kept,Consistent with unshifted consensus and visual features
+patch_0005,A=stain;B=ok;C=,stain,ok,0.81,ok,relabelled,"visual check: clean woven cloth, no visible smudge"
+patch_0006,A=broken_end;B=slub;C=,broken_end,slub,0.885,slub,relabelled,visual check: short bright horizontal streak (weft lump)
+patch_0027,A=stain;B=ok;C=,stain,ok,0.796,ok,relabelled,"visual check: clean bright cloth, no visible smudge"
+patch_0056,A=ok;B=stain;C=,ok,stain,0.779,stain,relabelled,visual check: soft dark fading smudge on upper right
+patch_0128,A=slub;B=broken_end;C=,slub,broken_end,0.796,broken_end,relabelled,visual check: thin dark vertical line across patch
+patch_0134,A=stain;B=ok;C=,stain,ok,0.632,ok,relabelled,"visual check: clean woven cloth, gentle lighting"
+patch_0162,A=stain;B=ok;C=ok,ok,ok,0.655,stain,relabelled,visual check: soft dark fading smudge on lower left
+patch_0174,A=hole;B=stain;C=ok,hole,stain,0.795,stain,relabelled,visual check: soft dark fading smudge on right
+patch_0221,A=stain;B=hole;C=ok,stain,ok,0.75,ok,relabelled,visual check: clean woven cloth with uniform lighting
+patch_0235,A=stain;B=ok;C=ok,ok,stain,0.62,stain,relabelled,visual check: soft dark fading smudge on upper right
+patch_0255,A=slub;B=slub;C=slub,slub,ok,0.718,slub,kept,visual check: short bright horizontal streak on right (kept over model ok suggestion)
+patch_0275,A=hole;B=stain;C=stain,stain,hole,0.705,hole,relabelled,visual check: very dark ragged tear showing dark table
+patch_0301,A=stain;B=;C=slub,stain,stain,0.41,slub,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0302,A=ok;B=;C=stain,ok,stain,0.73,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0305,A=stain;B=;C=ok,stain,ok,0.75,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0306,A=broken_end;B=;C=stain,broken_end,stain,0.647,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0307,A=ok;B=;C=broken_end,ok,ok,0.377,broken_end,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0309,A=stain;B=;C=ok,stain,ok,0.678,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0311,A=broken_end;B=;C=stain,broken_end,stain,0.822,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0312,A=ok;B=;C=broken_end,ok,broken_end,0.405,broken_end,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0313,A=hole;B=;C=ok,hole,ok,0.831,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0314,A=broken_end;B=;C=hole,broken_end,hole,0.674,hole,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0316,A=stain;B=;C=broken_end,stain,broken_end,0.896,broken_end,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0317,A=ok;B=;C=stain,ok,stain,0.569,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0318,A=slub;B=;C=ok,slub,ok,0.774,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0319,A=hole;B=;C=slub,hole,slub,0.729,slub,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0320,A=slub;B=;C=hole,slub,hole,0.971,hole,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0321,A=ok;B=;C=slub,ok,slub,0.671,slub,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0323,A=hole;B=;C=ok,hole,ok,0.799,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0325,A=ok;B=;C=hole,ok,hole,0.736,hole,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0326,A=stain;B=;C=ok,stain,ok,0.728,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0327,A=ok;B=;C=stain,ok,stain,0.622,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0328,A=stain;B=;C=ok,stain,ok,0.818,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0329,A=ok;B=;C=stain,ok,stain,0.931,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0332,A=broken_end;B=;C=ok,broken_end,ok,0.877,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0333,A=ok;B=;C=broken_end,ok,broken_end,0.892,broken_end,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0334,A=hole;B=;C=ok,hole,ok,0.813,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0335,A=stain;B=;C=hole,stain,hole,0.756,hole,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0336,A=stain;B=;C=ok,stain,ok,0.801,stain,kept,Batch 7 unshifted A agrees with house-rule label
+patch_0337,A=slub;B=;C=stain,slub,ok,0.553,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0338,A=stain;B=;C=broken_end,stain,slub,0.733,slub,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0339,A=broken_end;B=;C=stain,broken_end,stain,0.858,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0340,A=hole;B=;C=broken_end,hole,ok,0.556,broken_end,relabelled,visual check: thin dark vertical line across patch (kept over model ok suggestion)
+patch_0341,A=broken_end;B=;C=hole,broken_end,hole,0.675,hole,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0342,A=stain;B=;C=broken_end,stain,broken_end,0.918,broken_end,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0345,A=ok;B=;C=stain,ok,stain,0.918,stain,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0348,A=broken_end;B=;C=ok,broken_end,ok,0.789,ok,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0349,A=ok;B=;C=broken_end,ok,broken_end,0.598,broken_end,relabelled,Batch 7 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0351,A=broken_end;B=;C=ok,broken_end,ok,0.745,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0352,A=hole;B=;C=broken_end,hole,broken_end,0.386,broken_end,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0353,A=slub;B=;C=hole,slub,hole,0.791,hole,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0354,A=ok;B=;C=slub,ok,slub,0.929,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0355,A=slub;B=;C=ok,slub,ok,0.834,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0356,A=ok;B=;C=slub,ok,ok,0.335,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0357,A=stain;B=;C=ok,stain,ok,0.803,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0360,A=broken_end;B=;C=ok,broken_end,ok,0.799,stain,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0361,A=slub;B=;C=broken_end,slub,broken_end,0.704,broken_end,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0362,A=stain;B=;C=slub,stain,ok,0.855,slub,relabelled,visual check: short bright horizontal streak on left (kept over model ok suggestion)
+patch_0363,A=broken_end;B=;C=ok,broken_end,ok,0.752,stain,relabelled,visual check: faint soft dark smudge on upper right (kept over model ok suggestion)
+patch_0364,A=ok;B=;C=slub,ok,slub,0.905,slub,relabelled,visual check: short bright horizontal streak; A/C swapped broken_end vs slub
+patch_0366,A=stain;B=;C=ok,stain,ok,0.755,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0367,A=broken_end;B=;C=stain,broken_end,stain,0.955,stain,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0368,A=slub;B=;C=broken_end,slub,broken_end,0.887,broken_end,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0369,A=ok;B=;C=slub,ok,slub,0.955,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0370,A=broken_end;B=;C=ok,broken_end,ok,0.885,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0371,A=hole;B=;C=broken_end,hole,ok,0.536,broken_end,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0372,A=ok;B=;C=hole,ok,hole,0.787,hole,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0373,A=broken_end;B=;C=ok,broken_end,ok,0.815,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0374,A=stain;B=;C=broken_end,stain,broken_end,0.842,broken_end,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0375,A=hole;B=;C=stain,hole,stain,0.708,stain,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0376,A=broken_end;B=;C=hole,broken_end,hole,0.537,hole,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0377,A=hole;B=;C=broken_end,hole,broken_end,0.604,broken_end,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0378,A=slub;B=;C=hole,slub,hole,0.642,hole,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0379,A=stain;B=;C=slub,stain,slub,0.958,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0381,A=ok;B=;C=ok,ok,ok,0.714,stain,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0382,A=slub;B=;C=ok,slub,ok,0.733,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0383,A=stain;B=;C=slub,stain,slub,0.652,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0384,A=ok;B=;C=stain,ok,stain,0.815,stain,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0386,A=hole;B=;C=ok,hole,ok,0.856,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0387,A=stain;B=;C=hole,stain,hole,0.656,hole,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0388,A=slub;B=;C=stain,slub,stain,0.783,stain,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0389,A=hole;B=;C=slub,hole,stain,0.459,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0390,A=slub;B=;C=hole,slub,hole,0.819,hole,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0391,A=hole;B=;C=slub,hole,ok,0.696,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0392,A=slub;B=;C=hole,slub,hole,0.816,hole,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0393,A=ok;B=;C=slub,ok,slub,0.486,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0395,A=stain;B=;C=ok,stain,ok,0.658,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0396,A=slub;B=;C=stain,slub,stain,0.944,stain,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0397,A=ok;B=;C=slub,ok,slub,0.53,slub,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0398,A=hole;B=;C=ok,hole,ok,0.889,ok,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0399,A=ok;B=;C=stain,ok,hole,0.661,hole,relabelled,Batch 8 block fix: shifted Inspector A paper-sheet label down 1 row
+patch_0404,A=slub;B=;C=broken_end,slub,broken_end,0.506,broken_end,relabelled,visual check: thin dark vertical line across patch
+patch_0431,A=stain;B=;C=hole,stain,hole,0.684,hole,relabelled,visual check: very dark ragged tear showing dark table
